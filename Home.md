@@ -7,7 +7,7 @@ Here you will find out how to start with the plugin or in case you are a develop
 You may be familiar with plugins and how to install them, but anyway, each plugin has its own way<br>
 to be installed and work.
 
-Click here to know [how to install LockLogin](https://github.com/KarmaConfigs/LockLoginReborn/wiki)
+Click here to know [how to install LockLogin](https://github.com/KarmaConfigs/LockLoginReborn/wiki/How-to-install-LockLogin)
 
 ## Getting support
 
