@@ -50,7 +50,7 @@ To start, add the dependency to your pom.xml or gradle, the dependency is hosted
 </dependencies>
 ```
 
-###gradle
+### Gradle
 ```gradle
 dependencies {
     compile: 'ml.karmaconfigs:LockLogin-API:1.12.8-SNAPSHOT'
