@@ -1,0 +1,59 @@
+Welcome to the LockLogin wiki!
+
+Here you will find out how to start with the plugin or in case you are a developer, how to use LockLogin's API
+
+## How to start?
+
+You may be familiar with plugins and how to install them, but anyway, each plugin has its own way<br>
+to be installed and work.
+
+Click here to know [how to install LockLogin](https://github.com/KarmaConfigs/LockLoginReborn/wiki)
+
+## Getting support
+
+Nobody its perfect, and so nothing is, and that's why we are happy to give support in anything you need<br>
+about LockLogin.
+
+- Issues
+- Questions
+- Ideas
+
+Everything is wellcomed by and for LockLogin in [GSA discord](https://discord.gg/jRFfsdxnJR)
+
+## Opening a ticket
+
+If you need support for an issue, we highly recommend you opening a ticket, it's really easy, first of all join [GSA discord](https://discord.gg/jRFfsdxnJR) and follow instructions bellow
+![step 1 - Go to tickets](https://locklogin.eu/assets/step_1.png)
+![step 2 - Click on the 📩 icon](https://locklogin.eu/assets/step_2.png)
+
+## Developers
+
+As almost all the plugins in spigotmc, LockLogin has an API, a little bit hard to start with, but it will be familiar for you as it is very similar to bukkit/bungee API.
+
+To start, add the dependency to your pom.xml or gradle, the dependency is hosted at maven repo, most of the IDEs already search in that repository by default, so you don't have to add it to your repositories
+
+### Maven
+```xml
+<dependencies>
+    <dependency>
+        <groupId>ml.karmaconfigs</groupId>
+        <artifact>LockLogin-API</artifact>
+        <version>1.12.8-SNAPSHOT</version>
+        <scope>provided</scope>
+    <dependency>
+    <dependency>
+        <groupId>ml.karmaconfigs</groupId>
+        <artifact>LockLogin-Common</artifact>
+        <version>1.12.8-SNAPSHOT</version>
+        <scope>provided</scope>
+    <dependency>
+</dependencies>
+```
+
+###gradle
+```gradle
+dependencies {
+    compile: 'ml.karmaconfigs:LockLogin-API:1.12.8-SNAPSHOT'
+    compile: 'ml.karmaconfigs:LockLogin-Common:1.12.8-SNAPSHOT'
+}
+```
