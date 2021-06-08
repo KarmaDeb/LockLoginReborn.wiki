@@ -177,3 +177,5 @@ To unregister a listener or command ( unregistered automatically when the module
         appender.close();
     }
 ```
+
+LockLogin API has more features, but it will be better for you to check [javadocs](https://locklogin.eu/javadocs)
