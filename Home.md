@@ -40,13 +40,13 @@ To start, add the dependency to your pom.xml or gradle, the dependency is hosted
         <artifact>LockLogin-API</artifact>
         <version>1.12.8-SNAPSHOT</version>
         <scope>provided</scope>
-    <dependency>
+    </dependency>
     <dependency>
         <groupId>ml.karmaconfigs</groupId>
         <artifact>LockLogin-Common</artifact>
         <version>1.12.8-SNAPSHOT</version>
         <scope>provided</scope>
-    <dependency>
+    </dependency>
 </dependencies>
 ```
 
