@@ -36,15 +36,15 @@ To start, add the dependency to your pom.xml or gradle, the dependency is hosted
 ```xml
 <dependencies>
     <dependency>
-        <groupId>ml.karmaconfigs</groupId>
+        <groupId>eu.locklogin</groupId>
         <artifact>LockLogin-API</artifact>
-        <version>1.12.8-SNAPSHOT</version>
+        <version>1.12.11-SNAPSHOT</version>
         <scope>provided</scope>
     </dependency>
     <dependency>
-        <groupId>ml.karmaconfigs</groupId>
+        <groupId>eu.locklogin</groupId>
         <artifact>LockLogin-Common</artifact>
-        <version>1.12.8-SNAPSHOT</version>
+        <version>1.12.11-SNAPSHOT</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
@@ -53,7 +53,7 @@ To start, add the dependency to your pom.xml or gradle, the dependency is hosted
 ### Gradle
 ```gradle
 dependencies {
-    compile: 'ml.karmaconfigs:LockLogin-API:1.12.8-SNAPSHOT'
-    compile: 'ml.karmaconfigs:LockLogin-Common:1.12.8-SNAPSHOT'
+    compile: 'eu.locklogin:LockLogin-API:1.12.11-SNAPSHOT'
+    compile: 'eu.locklogin:LockLogin-Common:1.12.11-SNAPSHOT'
 }
 ```
