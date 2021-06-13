@@ -7,71 +7,32 @@ So the only way to interact with LockLogin is creating a module, otherwise you w
 
 ## Creating your first module
 
-First of all, create a sub-main class, that implements LoaderBootstrap.
 
-```java
-package com.mymodule.bukkit;
-
-import eu.locklogin.api.common.injector.classpath.ClassPathAppender;
-import eu.locklogin.api.common.injector.classpath.JarInJarClassPathAppender;
-import eu.locklogin.api.common.injector.loader.LoaderBootstrap;
-import eu.locklogin.api.module.bungee.JavaModule;
-
-public final class MainBootstrap implements LoaderBootstrap {
-
-    private final JavaModule loader;
-    private final ClassPathAppender appender;
-
-    public MainBootstrap(final JavaModule loader) {
-        this.loader = loader;
-        appender = new JarInJarClassPathAppender(getClass().getClassLoader());
-    }
-
-    @Override
-    public void onEnable() {
-        appender.addJarToClasspath(loader.getLockLogin().toPath());
-    }
-
-    @Override
-    public void onDisable() {
-        appender.close();
-    }
-}
-```
-
-Then, create a main class that extends JavaModule.
-When importing JavaModule class, you will see there're 3 JavaModule types, one for bukkit, one for bungee and another for velocity, use the one you need.
+First, create a main class that extends PluginModule.
 
 ```java
 package com.mymodule.bukkit;
 
 import eu.locklogin.api.common.injector.loader.JarInJarClassLoader;
 import eu.locklogin.api.common.injector.loader.LoaderBootstrap;
-import eu.locklogin.api.module.bukkit.JavaModule;
+import eu.locklogin.api.module.PluginModule;
 
-public class Main extends JavaModule {
-
-    private final LoaderBootstrap plugin;
-
-    public Main() {
-        JarInJarClassLoader loader = new JarInJarClassLoader(getClass().getClassLoader(), "premium.jarinjar");
-        plugin = loader.instantiatePlugin("com.mymodule.bukkit.MainBootstrap", JavaModule.class, this);
-    }
+public class Main extends PluginModule {
 
     /**
      * On module enable logic
      */
     @Override
-    public void onEnable() {
-        plugin.onEnable();
+    public void enable() {
+        //Do something
     }
 
     /**
      * On module disable logic
      */
     @Override
-    public void onDisable() {
-        plugin.onDisable();
+    public void disable() {
+        //Do something
     }
 }
 ```
@@ -106,26 +67,16 @@ public final class MyCommand extends Command {
 ```
 
 ```java
-public final class MainBootstrap implements LoaderBootstrap {
+public final class Main extends PluginModule {
 
-    private final JavaModule loader;
-    private final ClassPathAppender appender;
-
-    public MainBootstrap(final JavaModule loader) {
-        this.loader = loader;
-        appender = new JarInJarClassPathAppender(getClass().getClassLoader());
+    @Override
+    public void enable() {
+        getManager().registerCommand(new MyCommand());
     }
 
     @Override
-    public void onEnable() {
-        appender.addJarToClasspath(loader.getLockLogin().toPath());
-
-        loader.getManager().registerCommand(new MyCommand());
-    }
-
-    @Override
-    public void onDisable() {
-        appender.close();
+    public void disable() {
+        getConsole().sendMessage("Beep boop, &cdisabling");
     }
 }
 ```
@@ -156,11 +107,9 @@ public final class MyListener implements EventListener {
 
 ```java
     @Override
-    public void onEnable() {
-        appender.addJarToClasspath(loader.getLockLogin().toPath());
-
-        loader.getManager().registerCommand(new MyCommand());
-        loader.getManager().registerListener(new MyListener());
+    public void enable() {
+        getManager().registerCommand(new MyCommand());
+        getManager().registerListener(new MyListener());
     }
 ```
 
@@ -170,11 +119,9 @@ To unregister a listener or command ( unregistered automatically when the module
 
 ```java
     @Override
-    public void onDisable() {
-        loader.getManager().unregisterCommands();
-        loader.getManager().unregisterListeners();
-
-        appender.close();
+    public void disable() {
+        getManager().unregisterCommands();
+        getManager().unregisterListeners();
     }
 ```
 
