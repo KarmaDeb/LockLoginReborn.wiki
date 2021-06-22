@@ -18,7 +18,7 @@ about LockLogin.
 - Questions
 - Ideas
 
-Everything is wellcomed by and for LockLogin in [GSA discord](https://discord.gg/jRFfsdxnJR)
+Everything is wellcomed by and for LockLogin in [GSA discord](https://discord.gg/jRFfsdxnJR) or [LockLogin community](https://locklogin.eu/community)
 
 ## Opening a ticket
 
