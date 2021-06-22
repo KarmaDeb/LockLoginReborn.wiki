@@ -1,10 +1,10 @@
-LockLogin reborn changed some commands from version 1.1.0.9
-There's a list of commands with their description, permission and default options
+LockLogin reborn changed some commands from version 1.1.0.9<br>
+There's a list of commands with their description, permission and default options<br>
 
-👑 = OP
-❌ = Anyone has by default
-✔️ = Everyone has by default
-`<none>` = no permission node
+👑 = OP<br>
+❌ = Anyone has by default<br>
+✔️ = Everyone has by default<br>
+`<none>` = no permission node<br>
 
 
 | Command                                               | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        | Permission                                                                                                                                                                                                        | Default |
