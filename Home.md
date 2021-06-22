@@ -22,7 +22,11 @@ Everything is wellcomed by and for LockLogin in [GSA discord](https://discord.gg
 
 ## Opening a ticket
 
-If you need support for an issue, we highly recommend you opening a ticket, it's really easy, first of all join [GSA discord](https://discord.gg/jRFfsdxnJR) and follow instructions bellow
+The most easy and fast is joining the [locklogin community](https://locklogin.eu/community/) and create a new disccusion with the Help main tag
+![step 1 - create discussion](https://locklogin.eu/assets/step_community_1.png)
+Feel free to tag me (@KarmaDev)
+
+Other option for if you need support for an issue, is opening a ticket, it's really easy, first of all join [GSA discord](https://discord.gg/jRFfsdxnJR) and follow instructions bellow
 ![step 1 - Go to tickets](https://locklogin.eu/assets/step_1.png)
 ![step 2 - Click on the 📩 icon](https://locklogin.eu/assets/step_2.png)
 
