@@ -1,5 +1,5 @@
-# [Join the community - It's free](https://locklogin.eu/community)
 ## [LockLogin](https://github.com/KarmaConfigs/LockLoginReborn/wiki)
+### [Join the community](https://locklogin.eu/community)
 * ### [LockLogin web API](https://locklogin.eu/)
   * [Request version](https://locklogin.eu/version)
   * [Legacy](https://locklogin.eu/version?channel=legacy)
