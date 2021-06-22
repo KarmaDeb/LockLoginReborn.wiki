@@ -1,13 +1,9 @@
 LockLogin reborn changed some commands from version 1.1.0.9
-
 There's a list of commands with their description, permission and default options
 
 👑 = OP
-
 ❌ = Anyone has by default
-
 ✔️ = Everyone has by default
-
 `<none>` = no permission node
 
 
