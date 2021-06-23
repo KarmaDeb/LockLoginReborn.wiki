@@ -261,5 +261,6 @@ ModulePrefix: "$"
 | ClearChat 	| Clear the player chat when he joins the server. 	|
 | AccountsPerIp 	| ( THIS IS NOT THE SAME AS Register:Max ) This will limit the amount of users with a same IP that can be in the server at the same time, for example: 2 players with the same IP, if this setting is set to 1, only one of these players will be able to join. 	|
 | CheckNames 	| Check the player names, respecting mojang's name criterial. ( 3-16 characters, only _ as special character allowed ) 	|
-| Lang 	| Sets the plugin language, the current available official language ( doesn't need to download community language ) are: English, Spanish, French, German  The country code can be also used as the language ( Lang: en_EN; Lang: es_ES... ), you can find or create community languages [here](). To tell the plugin to use a community language, you must type the file name completely, for example community_enchantingTable.yml, would be Lang: community_enchantingTable 	|
+| Lang 	| Sets the plugin language, the current available official language ( doesn't need to download community language ) are: English, Spanish, French, German  The country code can be also used as the language ( Lang: en_EN; Lang: es_ES... ), you can find or create community languages [here](). 
+The community language file must start with messages_, for example messages_enchantingTable.yml, then in the configuration: Lang: 'enchantingTable' 	|
 | ModulePrefix 	| This will set the modules command prefix, by default it's $ ( for example: $helpme ) 	|
