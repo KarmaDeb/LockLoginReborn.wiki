@@ -1,5 +1,6 @@
+_[Join the community - It's free](https://locklogin.eu/community)_
 ## [LockLogin](https://github.com/KarmaConfigs/LockLoginReborn/wiki)
-## [Join the community - It's free](https://locklogin.eu/community)
+## For beginners
 * [How to install](https://github.com/KarmaConfigs/LockLoginReborn/wiki/How-to-install-LockLogin)
 * [Configuration](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Configuration)
 * [Commands and permissions](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Commands-and-permissions)
