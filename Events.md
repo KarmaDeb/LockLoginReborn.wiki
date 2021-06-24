@@ -8,6 +8,7 @@ The only thing you will need is basic knowledge of java, nothing more.
 public final class ClientFastAuthEvent extends Event {
      
      private final Object eventObj;
+     private boolean handled = false;
      
      /**
      * Initialize the event
@@ -20,6 +21,26 @@ public final class ClientFastAuthEvent extends Event {
      */
      public ClientFastAuthEvent(final Object eventOwner) {
          eventObj = eventOwner;
+     }
+     
+     /**
+     * Check if the event has been handled
+     *
+     * @return if the event has been handled
+     */
+     @Override
+     public final boolean isHandled() {
+         return handled;
+     }
+
+     /**
+     * Set the event handle status
+     *
+     * @param status the handle status
+     */
+     @Override
+     public final void setHandled(boolean status) {
+         handled = status;
      }
      
      /**
@@ -39,6 +60,7 @@ public final class ClientFastAuthEvent extends Event {
      
      private final Object eventObj;
      private final ModulePlayer client;
+     private boolean handled = false;
      
      /**
      * Initialize the event
@@ -59,6 +81,26 @@ public final class ClientFastAuthEvent extends Event {
          return player;
      }
 
+     /**
+     * Check if the event has been handled
+     *
+     * @return if the event has been handled
+     */
+    @Override
+    public final boolean isHandled() {
+        return handled;
+    }
+
+    /**
+     * Set the event handle status
+     *
+     * @param status the handle status
+     */
+    @Override
+    public final void setHandled(boolean status) {
+        handled = status;
+    }
+ 
      /**
      * Get the event instance
      *
@@ -81,11 +123,21 @@ public class JoinListener implements EventListener {
         ModulePlayer player = e.getPlayer();
         MyConfigurationObject configuration = new MyConfigurationObject();
         if (configuration.hasFastLogin(player.getUUID())) {
-            player.requestLogin();
-            
             ClientFastAuthEvent event = new ClientFastAuthEvent(e, player);
             JavaModuleManager.callEvent(event);
+
+            if (!event.isHandled()) {
+               player.requestLogin();
+            }
         }
     }
 }
 ```
+# Default events
+
+The plugin events are divided in 2 categories:
+- plugin
+- user
+
+Each category contains what it's name says, plugin and user related events.
+
