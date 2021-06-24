@@ -3,7 +3,7 @@
 * [How to install](https://github.com/KarmaConfigs/LockLoginReborn/wiki/How-to-install-LockLogin)
 * [Configuration](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Configuration)
 * [Commands and permissions](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Commands-and-permissions)
-### API
+## API
 * [Creating a module](https://github.com/KarmaConfigs/LockLoginReborn/wiki/How-to-create-a-module)
 * [Events](https://github.com/KarmaConfigs/LockLoginReborn/wiki/How-to-create-a-module)
 ## Web API
