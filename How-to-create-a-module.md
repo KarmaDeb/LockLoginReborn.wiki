@@ -125,4 +125,25 @@ To unregister a listener or command ( unregistered automatically when the module
     }
 ```
 
+## Module.yml
+
+Before compiling and using the module, you will need to setup a module.yml so LockLogin
+can read it and use the module.yml information to load your module.
+
+The module.yml looks like this:
+```yaml
+name: ModuleName
+version: ModuleVersion
+description:
+  - "This is the module"
+  - "description, it can be a string"
+  - "an array or even a list"
+load: PREPLUGIN #You can also use POSTPLUGIN
+author: ModuleAuthor
+update_url: "https://mydomain.com/info.txt"
+loader_bukkit: path.to.my.main.class.for.bukkit.extending.PluginModule
+loader_bungee: path.to.my.main.class.for.bungee.extending.PluginModule
+loader_velocity: path.to.my.main.class.for.velocity.extending.PluginModule
+```
+
 LockLogin API has more features, but it will be better for you to check [javadocs](https://locklogin.eu/javadocs)
