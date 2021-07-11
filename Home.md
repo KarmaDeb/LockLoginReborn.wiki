@@ -42,14 +42,14 @@ To start, add the dependency to your pom.xml or gradle, the dependency is hosted
     <dependency>
         <groupId>eu.locklogin</groupId>
         <artifact>LockLogin-API</artifact>
-        <version>1.12.23-SNAPSHOT</version>
+        <version>1.12.24-SNAPSHOT</version>
         <scope>provided</scope>
     </dependency>
     <!-- OPTIONAL -->
     <dependency>
         <groupId>eu.locklogin</groupId>
         <artifact>LockLogin-Common</artifact>
-        <version>1.12.23-SNAPSHOT</version>
+        <version>1.12.24-SNAPSHOT</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
@@ -58,9 +58,9 @@ To start, add the dependency to your pom.xml or gradle, the dependency is hosted
 ### Gradle
 ```gradle
 dependencies {
-    compile: 'eu.locklogin:LockLogin-API:1.12.23-SNAPSHOT'
+    compile: 'eu.locklogin:LockLogin-API:1.12.24-SNAPSHOT'
 
     //OPTIONAL
-    compile: 'eu.locklogin:LockLogin-Common:1.12.23-SNAPSHOT'
+    compile: 'eu.locklogin:LockLogin-Common:1.12.24-SNAPSHOT'
 }
 ```
