@@ -150,14 +150,16 @@ Each category contains what it's name says, plugin and user related events.
 | UpdateRequestEvent 	| This event is fired when the plugin requests<br>to update himself 	| #getSender<br>#canPerformUnsafeUpdate ( deprecated ) 	|
 
 # Client events
-| Event 	| Description 	| Methods 	|
-|-	|-	|-	|
-| AccountCreatedEvent 	| This event is fired when an account is created 	| #getPlayer 	|
+| Event 	                    | Description 	                | Methods 	|
+|-	                            |-	                            |-	        |
+| AccountCloseEvent             | This event is fired when an account is closed but the player stills in the game     | #getPlayer<br>#getIssuer |
+| AccountCreatedEvent 	        | This event is fired when an account is created 	| #getPlayer 	|
+| AccountRemovedEvent           | This event is fired when an account is removed    | #getRemovedAccount<br>#getIssuer  |
 | SessionInitializationEvent 	| This event is fired when the plugin initializes<br>a client session 	| #getPlayer<br>#getSession 	|
-| UserAuthenticateEvent 	| This event is fired when a player tries authenticate<br>his credentials:<br>- Register<br>- Login<br>- Pin<br>- 2FA 	| #getPlayer<br>#getAuthType<br>#getAuthResult<br>#getAuthMessage 	|
-| UserHookEvent 	| This event is fired when a player is hooked by the plugin.<br><br>This event is fired before his session is created, but is<br>recognized by LockLogin as an humman valid player 	| #getPlayer 	|
-| UserJoinEvent 	| This event is fired when a player joins the server, before validating<br>he's secure and is valid for the server 	| #getIp<br>#getAccountId<br>#getName 	|
-| UserPostJoinEvent 	| This event is fire when the player account has been completely initialized<br>and has been secure-verified by the plugin for the server and is secure to manipulate<br>him 	| #getPlayer 	|
-| UserPreJoinEvent 	| This event is fired before the player joins the server, and before is even recognized as player<br>by the server 	| #getIp<br>#getAccountId<br>#getName 	|
-| UserQuitEvent 	| This event is fired when a player leaves the server, independent of the reason, if a player<br>is not longer in the server, this event will be fired 	| #getPlayer 	|
-| UserUnHookEvent 	| This event is fired when a player is unhooked from the plugin, but not necessarily because he<br>left the server 	| #getPlayer 	|
+| UserAuthenticateEvent 	    | This event is fired when a player tries authenticate<br>his credentials:<br>- Register<br>- Login<br>- Pin<br>- 2FA 	| #getPlayer<br>#getAuthType<br>#getAuthResult<br>#getAuthMessage 	|
+| UserHookEvent 	            | This event is fired when a player is hooked by the plugin.<br><br>This event is fired before his session is created, but is<br>recognized by LockLogin as an humman valid player 	| #getPlayer 	|
+| UserJoinEvent 	            | This event is fired when a player joins the server, before validating<br>he's secure and is valid for the server 	| #getIp<br>#getAccountId<br>#getName 	|
+| UserPostJoinEvent 	        | This event is fire when the player account has been completely initialized<br>and has been secure-verified by the plugin for the server and is secure to manipulate<br>him 	| #getPlayer 	|
+| UserPreJoinEvent 	            | This event is fired before the player joins the server, and before is even recognized as player<br>by the server 	| #getIp<br>#getAccountId<br>#getName 	|
+| UserQuitEvent 	            | This event is fired when a player leaves the server, independent of the reason, if a player<br>is not longer in the server, this event will be fired 	| #getPlayer 	|
+| UserUnHookEvent 	            | This event is fired when a player is unhooked from the plugin, but not necessarily because he<br>left the server 	| #getPlayer 	|
