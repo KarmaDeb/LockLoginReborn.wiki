@@ -182,21 +182,21 @@ For example, UserJoinEvent. By handling this event, the client would be kicked w
 
 But not all events can be handled, there's a list of which events can be handled.
 
-| Event 	                    | Handelable 	                |
-|-                              |-                              |
-| MigrationRequestEvent         | :x:                           |
-| ModuleStatusChangeEvent       | :x:                           |
+| Event 	                | Handelable 	 |
+|-                              |-               |
+| MigrationRequestEvent         | ❌            |
+| ModuleStatusChangeEvent       | ❌            |
 | PluginProcessCommandEvent     | ✅            |
-| PluginStatusChangeEvent       | :x:                           |
-| UpdateRequestEvent            | :x:                           |
-| AccountCloseEvent             | :x:                           |
-| AccountCreatedEvent           | :x:                           |
-| AccountRemovedEvent           | :x:                           |
-| SessionInitializationEvent    | :x:                           |
-| UserAuthenticateEvent         | :x:                           |
-| UserHookEvent                 | :x:                           |
-| UserJoinEvent                 | ✅                            |
+| PluginStatusChangeEvent       | ❌            |
+| UpdateRequestEvent            | ❌            |
+| AccountCloseEvent             | ❌            |
+| AccountCreatedEvent           | ❌            |
+| AccountRemovedEvent           | ❌            |
+| SessionInitializationEvent    | ❌            |
+| UserAuthenticateEvent         | ❌            |
+| UserHookEvent                 | ❌            |
+| UserJoinEvent                 | ✅            |
 | UserPostJoinEvent             | ✅            |
 | UserPreJoinEvent              | ✅            |
-| UserQuitEvent                 | :x:                           |
-| UserUnHookEvent               | :x:                           |
+| UserQuitEvent                 | ❌            |
+| UserUnHookEvent               | ❌            |
