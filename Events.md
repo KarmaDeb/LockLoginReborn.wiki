@@ -163,3 +163,40 @@ Each category contains what it's name says, plugin and user related events.
 | UserPreJoinEvent 	            | This event is fired before the player joins the server, and before is even recognized as player<br>by the server 	| #getIp<br>#getAccountId<br>#getName 	|
 | UserQuitEvent 	            | This event is fired when a player leaves the server, independent of the reason, if a player<br>is not longer in the server, this event will be fired 	| #getPlayer 	|
 | UserUnHookEvent 	            | This event is fired when a player is unhooked from the plugin, but not necessarily because he<br>left the server 	| #getPlayer 	|
+
+## Handeling events
+When using the API, you may have noticed there're 3 extra methods, in all the event objects, which are
+
+```java
+Event.isHandleable() //Returns if the event can be handled
+Event.isHandled() //Returns if the event is handled
+Event.getHandleReason() // Returns the event handle reason
+Event.setHandled(Boolean, String) // Set the event handle status and reason
+Event.getEvent() // Get the event parent event, this can be another LockLogin event, bukkit event, bungee event or even velocity event
+```
+
+### What is handling an event in LockLogin
+Handling an event in LockLogin means you have taken the event and you've done some action on it or some of its recipients.
+
+For example, UserJoinEvent. By handling this event, the client would be kicked with the handle reason. Why? Handling an event, is like stoping it for keep going, and stoping join event, means stop client connection request.
+
+But not all events can be handled, there's a list of which events can be handled.
+
+| Event 	                    | Handelable 	                |
+|-                              |-                              |
+| MigrationRequestEvent         | :x:                           |
+| ModuleStatusChangeEvent       | :x:                           |
+| PluginProcessCommandEvent     | :white_check_mark:            |
+| PluginStatusChangeEvent       | :x:                           |
+| UpdateRequestEvent            | :x:                           |
+| AccountCloseEvent             | :x:                           |
+| AccountCreatedEvent           | :x:                           |
+| AccountRemovedEvent           | :x:                           |
+| SessionInitializationEvent    | :x:                           |
+| UserAuthenticateEvent         | :x:                           |
+| UserHookEvent                 | :x:                           |
+| UserJoinEvent                 | :white_check_mark:            |
+| UserPostJoinEvent             | :white_check_mark:            |
+| UserPreJoinEvent              | :white_check_mark:            |
+| UserQuitEvent                 | :x:                           |
+| UserUnHookEvent               | :x:                           |
