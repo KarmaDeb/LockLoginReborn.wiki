@@ -182,7 +182,7 @@ For example, UserJoinEvent. By handling this event, the client would be kicked w
 
 But not all events can be handled, there's a list of which events can be handled.
 
-| Event 	                | Handelable 	 |
+| Event 	                | Handleable 	 |
 |-                              |-               |
 | MigrationRequestEvent         | ❌            |
 | ModuleStatusChangeEvent       | ❌            |
