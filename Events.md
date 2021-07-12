@@ -195,8 +195,8 @@ But not all events can be handled, there's a list of which events can be handled
 | SessionInitializationEvent    | :x:                           |
 | UserAuthenticateEvent         | :x:                           |
 | UserHookEvent                 | :x:                           |
-| UserJoinEvent                 | :white_check_mark:            |
-| UserPostJoinEvent             | :white_check_mark:            |
-| UserPreJoinEvent              | :white_check_mark:            |
+| UserJoinEvent                 | ✅                            |
+| UserPostJoinEvent             | ✔️            |
+| UserPreJoinEvent              | ✔️            |
 | UserQuitEvent                 | :x:                           |
 | UserUnHookEvent               | :x:                           |
