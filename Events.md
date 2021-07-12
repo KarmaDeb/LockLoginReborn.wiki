@@ -186,7 +186,7 @@ But not all events can be handled, there's a list of which events can be handled
 |-                              |-                              |
 | MigrationRequestEvent         | :x:                           |
 | ModuleStatusChangeEvent       | :x:                           |
-| PluginProcessCommandEvent     | :white_check_mark:            |
+| PluginProcessCommandEvent     | ✅            |
 | PluginStatusChangeEvent       | :x:                           |
 | UpdateRequestEvent            | :x:                           |
 | AccountCloseEvent             | :x:                           |
@@ -196,7 +196,7 @@ But not all events can be handled, there's a list of which events can be handled
 | UserAuthenticateEvent         | :x:                           |
 | UserHookEvent                 | :x:                           |
 | UserJoinEvent                 | ✅                            |
-| UserPostJoinEvent             | ✔️            |
-| UserPreJoinEvent              | ✔️            |
+| UserPostJoinEvent             | ✅            |
+| UserPreJoinEvent              | ✅            |
 | UserQuitEvent                 | :x:                           |
 | UserUnHookEvent               | :x:                           |
