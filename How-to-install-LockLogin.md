@@ -89,3 +89,11 @@ Servers:
 ```
 6. Edit ProxyKey and make it match with all your proxies proxy.yml configuration
 7. Start your proxies and servers
+
+# Installing modules
+LockLogin API works a bit different in comparation from other plugins. To enforce the security between the plugin and the server, LockLogin API must be accessed trough a LockLogin module plugin
+
+A LockLogin module plugin, is a plugin, but for LockLogin, being able to add functionalities to it.
+
+The installation process for modules is the same on all platforms, and it's relative easy.
+Just drag and drop the module jar file into plugins/LockLogin/plugin/modules 
