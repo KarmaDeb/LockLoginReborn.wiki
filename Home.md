@@ -37,30 +37,33 @@ As almost all the plugins in spigotmc, LockLogin has an API, a little bit hard t
 To start, add the dependency to your pom.xml or gradle, the dependency is hosted at maven repo, most of the IDEs already search in that repository by default, so you don't have to add it to your repositories
 
 ### Maven
+### API ![Maven Central](https://maven-badges.herokuapp.com/maven-central/eu.locklogin/LockLogin-API/badge.svg?style=flat-square)
+### COMMONS ![Maven Central](https://maven-badges.herokuapp.com/maven-central/eu.locklogin/LockLogin-common/badge.svg?style=flat-square)
 ```xml
 <dependencies>
     <dependency>
         <groupId>eu.locklogin</groupId>
-        <artifact>LockLogin-API</artifact>
-        <version>1.12.27</version>
+        <artifactId>LockLogin-API</artifactId>
+        <version>{api-version}</version>
         <scope>provided</scope>
     </dependency>
     <!-- OPTIONAL -->
     <dependency>
         <groupId>eu.locklogin</groupId>
-        <artifact>LockLogin-Common</artifact>
-        <version>1.12.27</version>
+        <artifactId>LockLogin-common</artifactId>
+        <version>{common-version}</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
 ```
 
-### Gradle
+## Gradle
+
 ```gradle
 dependencies {
-    compile: 'eu.locklogin:LockLogin-API:1.12.27'
-
+    compile "eu.locklogin:LockLogin-API:{api-version}"
+    
     //OPTIONAL
-    compile: 'eu.locklogin:LockLogin-Common:1.12.27'
+    compile "eu.locklogin:LockLogin-common:{common-version}"
 }
 ```
