@@ -1,6 +1,6 @@
 # Does LockLogin have PlaceholderAPI support
 
-Since the version over legacy LockLogin ( 1.1.0.9 ), LockLogin has PlaceholderAPI support.
+Since the version after legacy LockLogin ( 1.1.0.9 ), LockLogin has PlaceholderAPI support.
 
 These are the placeholders:
 
