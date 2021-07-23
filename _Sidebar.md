@@ -4,6 +4,7 @@ _[Join the community - It's free](https://locklogin.eu/community)_
 * [How to install](https://github.com/KarmaConfigs/LockLoginReborn/wiki/How-to-install-LockLogin)
 * [Configuration](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Configuration)
 * [Commands and permissions](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Commands-and-permissions)
+* [PlaceholderAPI](https://github.com/KarmaConfigs/LockLoginReborn/wiki/PlaceholderAPI-support)
 ## API
 * [Getting started](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Importing-API)
 * [Creating a module](https://github.com/KarmaConfigs/LockLoginReborn/wiki/How-to-create-a-module)
