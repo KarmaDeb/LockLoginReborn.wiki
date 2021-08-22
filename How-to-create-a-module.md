@@ -140,10 +140,15 @@ description:
   - "an array or even a list"
 load: PREPLUGIN #You can also use POSTPLUGIN
 author: ModuleAuthor
-update_url: "https://mydomain.com/info.txt"
+update_url: "https://mydomain.com/modulename/" #There must exist a latest.txt file
 loader_bukkit: path.to.my.main.class.for.bukkit.extending.PluginModule
 loader_bungee: path.to.my.main.class.for.bungee.extending.PluginModule
 loader_velocity: path.to.my.main.class.for.velocity.extending.PluginModule
+```
+### latest.txt format
+```
+1.0.0
+https://mydomain.com/modulename/Latest.jar
 ```
 
 LockLogin API has more features, but it will be better for you to check [javadocs](https://locklogin.eu/javadocs)
