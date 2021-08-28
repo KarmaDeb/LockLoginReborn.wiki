@@ -60,7 +60,7 @@ public final class MyCommand extends Command {
      * @param parameters the command parameters
      */
     @Override
-    public void processCommand(String arg, Object sender, String... parameters) {
+    public void processCommand(String arg, ModuleSender sender, String... parameters) {
         //TODO: Do something
     }
 }
