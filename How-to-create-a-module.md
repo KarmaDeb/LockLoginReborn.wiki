@@ -44,6 +44,7 @@ Yes, LockLogin API allows you to create your own command, by default the LockLog
 
 ```java
 import eu.locklogin.api.module.plugin.api.command.Command;
+import eu.locklogin.api.module.plugin.javamodule.sender.ModuleSender;
 
 public final class MyCommand extends Command {
 
