@@ -195,7 +195,7 @@ But not all events can be handled, there's a list of which events can be handled
 | MigrationRequestEvent         | ❌           | ModuleServerMessageEvent | ✅         | AccountCloseEvent           | ❌        |
 | ModuleStatusChangeEvent       | ❌           | ServerSendMessageEvent   | ✅         | AccountCreatedEvent         | ❌        |
 | PluginIpValidationEvent       | ✅           |                          | ❓          | AccountRemovedEvent         | ❌        | 
-| PluginProcessCommandEvent     | ✅           |                          | ❓          | SessionInitializationEvent  | ❌        |
+| PluginProcess-<br>CommandEvent | ✅           |                          | ❓          | SessionInitializationEvent  | ❌        |
 | PluginStatusChangeEvent       | ❌           |                          | ❓          | UserAuthenticateEvent       | ❌        |
 | UpdateRequestEvent            | ❌           |                          | ❓          | UserHookEvent               | ❌        |
 |                               | ❓            |                          | ❓          | UserJoinEvent               | ✅        |
