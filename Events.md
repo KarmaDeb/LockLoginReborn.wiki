@@ -145,9 +145,16 @@ Each category contains what it's name says, plugin and user related events.
 |-	|-	|-	|
 | MigrationRequestEvent 	| This event is fired when the plugin<br>starts to migrate an account from an<br>AccountManager to another one 	| #getSource<br>#getTarget 	|
 | ModuleStatusChangeEvent 	| This event is fired when a module changes<br>his status to loaded or unloaded 	| #getStatus<br>#getModule<br>#getLoader 	|
+| PluginIpValidationEvent       | This event is fired when the plugin validates the IP in these cases:<br>- The IP pinged server<br>- The IP is valid<br>- The IP is not from a known proxy | #setHandled(PluginModule, ValidationResult, Boolean, String)<br>#getHandleOwner<br>#getProcess<br>#getResult
 | PluginProcessCommandEvent 	| This event is fired when the plugin process<br>a module command 	| #getArgument<br>#getParameters<br>#getSender 	|
 | PluginStatusChangeEvent 	| This event is fired when the plugin changes<br>his status to loaded, unloaded, reload_start,<br>reload_end or update_start, update_end 	| #getStatus 	|
 | UpdateRequestEvent 	| This event is fired when the plugin requests<br>to update himself 	| #getSender<br>#canPerformUnsafeUpdate ( deprecated ) 	|
+
+# Server events
+| Event 	| Description 	| Methods 	|
+|-	|-	|-	|
+| ModuleServerMessageEvent      | This event (inherits from ServerSendMessageEvent) is fired when a module sends a message to the console | #setReplace(Integer, Object)<br>#addReplacement(Object)<br>#getModule<br>#getReplaces<br>#getReplace(Integer)<br>#setMessage(String)<br>#getMessage
+| ServerSendMessageEvent        | This event is not fired as it's currently fired from an abstract object, but this event is fired when a module sender sends a message to the console | #setMessage(String)<br>#getMessage
 
 # Client events
 | Event 	                    | Description 	                | Methods 	|
@@ -163,6 +170,7 @@ Each category contains what it's name says, plugin and user related events.
 | UserPreJoinEvent 	            | This event is fired before the player joins the server, and before is even recognized as player<br>by the server 	| #getIp<br>#getAccountId<br>#getName 	|
 | UserQuitEvent 	            | This event is fired when a player leaves the server, independent of the reason, if a player<br>is not longer in the server, this event will be fired 	| #getPlayer 	|
 | UserUnHookEvent 	            | This event is fired when a player is unhooked from the plugin, but not necessarily because he<br>left the server 	| #getPlayer 	|
+| VelocityGameProfileEvent          | This event is fired only in Velocity, and its fired when Velocity requests the client game profile, containing UUID, Skin properties etc... | |
 
 ## Handeling events
 When using the API, you may have noticed there're 3 extra methods, in all the event objects, which are
@@ -186,9 +194,12 @@ But not all events can be handled, there's a list of which events can be handled
 |-                              |-               |
 | MigrationRequestEvent         | ❌            |
 | ModuleStatusChangeEvent       | ❌            |
+| PluginIpValidationEvent       | ✅            |
 | PluginProcessCommandEvent     | ✅            |
 | PluginStatusChangeEvent       | ❌            |
 | UpdateRequestEvent            | ❌            |
+| ModuleServerMessageEvent      | ✅            |
+| ServerSendMessageEvent        | ✅            |
 | AccountCloseEvent             | ❌            |
 | AccountCreatedEvent           | ❌            |
 | AccountRemovedEvent           | ❌            |
@@ -200,3 +211,4 @@ But not all events can be handled, there's a list of which events can be handled
 | UserPreJoinEvent              | ✅            |
 | UserQuitEvent                 | ❌            |
 | UserUnHookEvent               | ❌            |
+| VelocityGameProfileEvent      | ❌            |
