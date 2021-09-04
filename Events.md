@@ -190,25 +190,17 @@ For example, UserJoinEvent. By handling this event, the client would be kicked w
 
 But not all events can be handled, there's a list of which events can be handled.
 
-| Event 	                | Handleable 	 |
-|-                              |-               |
-| MigrationRequestEvent         | ❌            |
-| ModuleStatusChangeEvent       | ❌            |
-| PluginIpValidationEvent       | ✅            |
-| PluginProcessCommandEvent     | ✅            |
-| PluginStatusChangeEvent       | ❌            |
-| UpdateRequestEvent            | ❌            |
-| ModuleServerMessageEvent      | ✅            |
-| ServerSendMessageEvent        | ✅            |
-| AccountCloseEvent             | ❌            |
-| AccountCreatedEvent           | ❌            |
-| AccountRemovedEvent           | ❌            |
-| SessionInitializationEvent    | ❌            |
-| UserAuthenticateEvent         | ❌            |
-| UserHookEvent                 | ❌            |
-| UserJoinEvent                 | ✅            |
-| UserPostJoinEvent             | ✅            |
-| UserPreJoinEvent              | ✅            |
-| UserQuitEvent                 | ❌            |
-| UserUnHookEvent               | ❌            |
-| VelocityGameProfileEvent      | ❌            |
+| Plugin events 	        | Handleable 	| |  Server events           | Handleable | | Client events               | Handleable |
+|-                              |-              |- |-                         |-          |- |-                           |-           |
+| MigrationRequestEvent         | ❌           | | ModuleServerMessageEvent | ✅         | | AccountCloseEvent           | ❌        |
+| ModuleStatusChangeEvent       | ❌           | | ServerSendMessageEvent   | ✅         | | AccountCreatedEvent         | ❌        |
+| PluginIpValidationEvent       | ✅           | |                          | ❓          | | AccountRemovedEvent         | ❌        | 
+| PluginProcessCommandEvent     | ✅           | |                          | ❓          | | SessionInitializationEvent  | ❌        |
+| PluginStatusChangeEvent       | ❌           | |                          | ❓          | | UserAuthenticateEvent       | ❌        |
+| UpdateRequestEvent            | ❌           | |                          | ❓          | | UserHookEvent               | ❌        |
+|                               | ❓            | |                          | ❓          | | UserJoinEvent               | ✅        |
+|                               | ❓            | |                          | ❓          | | UserPostJoinEvent           | ✅        |
+|                               | ❓            | |                          | ❓          | | UserPreJoinEvent            | ✅        |
+|                               | ❓            | |                          | ❓          | | UserQuitEvent               | ❌        |
+|                               | ❓            | |                          | ❓          | | UserUnHookEvent             | ❌        |
+|                               | ❓            | |                          | ❓          | | VelocityGameProfileEvent    | ❌        |
