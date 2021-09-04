@@ -124,7 +124,7 @@ public class JoinListener implements EventListener {
         MyConfigurationObject configuration = new MyConfigurationObject();
         if (configuration.hasFastLogin(player.getUUID())) {
             ClientFastAuthEvent event = new ClientFastAuthEvent(e, player);
-            JavaModuleManager.callEvent(event);
+            ModulePlugin.callEvent(event);
 
             if (!event.isHandled()) {
                player.requestLogin();
