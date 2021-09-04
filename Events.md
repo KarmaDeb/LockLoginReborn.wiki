@@ -137,6 +137,7 @@ public class JoinListener implements EventListener {
 
 The plugin events are divided in 2 categories:
 - plugin
+- server
 - user
 
 Each category contains what it's name says, plugin and user related events.
