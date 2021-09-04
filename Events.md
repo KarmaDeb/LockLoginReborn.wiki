@@ -190,12 +190,12 @@ For example, UserJoinEvent. By handling this event, the client would be kicked w
 
 But not all events can be handled, there's a list of which events can be handled.
 
-| Plugin events 	        | Handleable 	|  Server events           | Handleable | Client events               | Handleable |
-|-                              |-              |-                         |-          |-                           |-           |
+| Plugin events 	        |               |  Server events           |            | Client events              |            |
+|-                              |-              |-                         |-           |-                           |-           |
 | MigrationRequestEvent         | ❌           | ModuleServerMessageEvent | ✅         | AccountCloseEvent           | ❌        |
 | ModuleStatusChangeEvent       | ❌           | ServerSendMessageEvent   | ✅         | AccountCreatedEvent         | ❌        |
 | PluginIpValidationEvent       | ✅           |                          | ❓          | AccountRemovedEvent         | ❌        | 
-| PluginProcess-<br>CommandEvent | ✅           |                          | ❓          | SessionInitializationEvent  | ❌        |
+| PluginProcessCommandEvent     | ✅           |                          | ❓          | SessionInitializationEvent  | ❌        |
 | PluginStatusChangeEvent       | ❌           |                          | ❓          | UserAuthenticateEvent       | ❌        |
 | UpdateRequestEvent            | ❌           |                          | ❓          | UserHookEvent               | ❌        |
 |                               | ❓            |                          | ❓          | UserJoinEvent               | ✅        |
