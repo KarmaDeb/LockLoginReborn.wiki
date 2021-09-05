@@ -154,7 +154,7 @@ Each category contains what it's name says, plugin and user related events.
 # Server events
 | Event 	| Description 	| Methods 	|
 |-	|-	|-	|
-| ModuleServerMessageEvent      | This event (inherits from ServerSendMessageEvent) is fired when a module sends a message to the console | #setReplace(Integer, Object)<br>#addReplacement(Object)<br>#getModule<br>#getReplaces<br>#getReplace(Integer)<br>#setMessage(String)<br>#getMessage
+| ModuleServerMessageEvent      | This event (inherits from ServerSendMessageEvent) is fired when a module sends a message to the console | #setReplace(Integer, Object)<br>#addReplacement(Object)<br>#getModule<br>#getReplacesAmount<br>#getReplaces<br>#getReplace(Integer)<br>#setMessage(String)<br>#getMessage
 | ServerSendMessageEvent        | This event is not fired as it's currently fired from an abstract object, but this event is fired when a module sender sends a message to the console | #setMessage(String)<br>#getMessage
 
 # Client events
