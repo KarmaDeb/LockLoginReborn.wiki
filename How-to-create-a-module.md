@@ -37,21 +37,6 @@ public class Main extends PluginModule {
 }
 ```
 
-```java
-public final class Main extends PluginModule {
-
-    @Override
-    public void enable() {
-        getManager().registerCommand(new MyCommand());
-    }
-
-    @Override
-    public void disable() {
-        getConsole().sendMessage("Beep boop, &cdisabling");
-    }
-}
-```
-
 ## Module.yml
 
 Before compiling and using the module, you will need to setup a module.yml so LockLogin
