@@ -1,4 +1,5 @@
-# LockLoginAPI allows you to create your own command managed by LockLogin. This command will be visible only by LockLogin.
+# LockLoginAPI commands
+LockLogin allows you to create your own command managed by LockLogin. This command will be visible only by LockLogin.
 
 ## Getting started
 
