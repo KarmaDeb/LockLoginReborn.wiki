@@ -10,6 +10,7 @@ _[Join the community - It's free](https://locklogin.eu/community)_
 * [Creating a module](https://github.com/KarmaConfigs/LockLoginReborn/wiki/How-to-create-a-module)
 * [Events](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Events)
 * [Commands](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Commands)
+* [Module player](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Module-Player)
 ## Web API
 * [Request version](https://locklogin.eu/version)
 * [Legacy](https://locklogin.eu/version?channel=legacy)
