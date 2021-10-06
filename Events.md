@@ -112,7 +112,9 @@ public final class ClientFastAuthEvent extends Event {
     }
 }
 ```
-3. Calling the event
+# Registering an event listener
+You can also listen to other LockLogin events or module events by creating an EventListener
+
 ```java
 public class JoinListener implements EventListener {
 
@@ -133,6 +135,30 @@ public class JoinListener implements EventListener {
     }
 }
 ```
+
+### After creating the EventListener
+
+```java
+public class Main extends PluginModule {
+
+    /**
+     * On module enable logic
+     */
+    @Override
+    public void enable() {
+        getPlugin().registerListener(new JoinListener());
+    }
+
+    /**
+     * On module disable logic
+     */
+    @Override
+    public void disable() {
+        getPlugin().unregisterListener(new JoinListener());
+    }
+}
+```
+
 # Default events
 
 The plugin events are divided in 2 categories:
