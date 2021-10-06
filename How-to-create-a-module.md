@@ -37,36 +37,6 @@ public class Main extends PluginModule {
 }
 ```
 
-## Creating and registering a command
-
-Yes, LockLogin API allows you to create your own command, by default the LockLogin module prefix is $, but you can change this in plugin configuration
-
-
-```java
-import eu.locklogin.api.module.plugin.api.command.Command;
-import eu.locklogin.api.module.plugin.javamodule.sender.ModuleSender;
-
-public final class MyCommand extends Command {
-
-    public MyCommand() {
-        super("My command description", "label1", "lbl1", "lab1");
-    }
-
-    /**
-     * Process the command when
-     * its fired
-     *
-     * @param arg        the used argument
-     * @param sender     the command sender
-     * @param parameters the command parameters
-     */
-    @Override
-    public void processCommand(String arg, ModuleSender sender, String... parameters) {
-        //TODO: Do something
-    }
-}
-```
-
 ```java
 public final class Main extends PluginModule {
 
@@ -80,50 +50,6 @@ public final class Main extends PluginModule {
         getConsole().sendMessage("Beep boop, &cdisabling");
     }
 }
-```
-
-## Registering event listeners
-
-Events are an effective way to listen when something happens on the plugin, like an user creates his account or an user quits the server
-
-
-```java
-
-import eu.locklogin.api.module.plugin.api.event.util.EventListener;
-
-public final class MyListener implements EventListener {
-
-
-    @ModuleEventHandler(priority = ModuleEventHandler.Priority.LAST)
-    public void onAuth(UserAuthenticateEvent e) {
-        //TODO: Do something
-    }
-
-    @ModuleEventHandler(priority = ModuleEventHandler.Priority.AFTER, after = "OtherModuleName")
-    public void onAuth(UserPostJoinEvent e) {
-        //TODO: Do something
-    }
-}
-```
-
-```java
-    @Override
-    public void enable() {
-        getManager().registerCommand(new MyCommand());
-        getManager().registerListener(new MyListener());
-    }
-```
-
-## Unregistering listeners or commands
-
-To unregister a listener or command ( unregistered automatically when the module turns off ), you must do the following
-
-```java
-    @Override
-    public void disable() {
-        getManager().unregisterCommands();
-        getManager().unregisterListeners();
-    }
 ```
 
 ## Module.yml
