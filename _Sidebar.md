@@ -9,6 +9,7 @@ _[Join the community - It's free](https://locklogin.eu/community)_
 * [Getting started](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Importing-API)
 * [Creating a module](https://github.com/KarmaConfigs/LockLoginReborn/wiki/How-to-create-a-module)
 * [Events](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Events)
+* [Commands](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Commands)
 ## Web API
 * [Request version](https://locklogin.eu/version)
 * [Legacy](https://locklogin.eu/version?channel=legacy)
