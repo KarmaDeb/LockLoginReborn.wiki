@@ -161,7 +161,7 @@ public class Main extends PluginModule {
 
 # Default events
 
-The plugin events are divided in 2 categories:
+The plugin events are divided in 3 categories:
 - plugin
 - server
 - user
