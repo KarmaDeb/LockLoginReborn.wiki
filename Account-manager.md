@@ -305,7 +305,7 @@ public AccountManager retrieve(final String name) {
 ## By CurrentPlatform
 ```java
 public AccountManager retrieve(final UUID id) {
-    AccountManager manager = CurrentPlatform.getAccountManager(new Class[]{AccountId.class}, AccountId.fromUUID(id));
+    AccountManager manager = CurrentPlatform.getAccountManager(new Class[]{AccountID.class}, AccountId.fromUUID(id));
 }
 
 public AccountManager retrieve(final String name) {
