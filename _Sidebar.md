@@ -18,3 +18,4 @@ _[Join the community - It's free](https://locklogin.eu/community)_
 * [Snapshot](https://locklogin.eu/version?channel=snapshot)
 * [Release candidate](https://locklogin.eu/version?channel=rc)
 * [Release](https://locklogin.eu/version?channel=release)
+* [Fetch changelog](https://locklogin.eu/version?display=changelog)
