@@ -62,7 +62,7 @@ public final class Listener implement EventListener {
 ```
 
 # In your plugin
-```
+```java
 public class Main extends JavaPlugin {
     
     @Override
