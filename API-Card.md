@@ -9,12 +9,12 @@ public class TeleportCard extends APICard<ModulePlayer> {
     private ModulePlayer player;
 
     /**
-     * Initialize the client card
+     * Initialize the teleport card
      *
      * @param module the module owning this card
      * @param client the client managed in this card
      */
-    public ClientCard(final PluginModule module, final ModulePlayer client) {
+    public TeleportCard(final PluginModule module, final ModulePlayer client) {
         super(module, "teleport");
         player = client;
     }
