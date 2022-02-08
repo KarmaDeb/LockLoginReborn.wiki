@@ -76,7 +76,7 @@ public class Main extends JavaPlugin {
         if (contact != null) {
             new Thread(() -> {
                 while (contact.consumeCard("teleport")) {
-                    APICard<ModulePlayer> card = contact.getCard("teleport");
+                    APICard<ModulePlayer> card = contact.getCard("MyModuleName:teleport");
                     if (card != null) {
                         ModulePlayer player = card.get();
                         UUID id = player.getUUID();
