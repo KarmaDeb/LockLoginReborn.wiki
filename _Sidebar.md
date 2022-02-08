@@ -12,6 +12,7 @@ _[Join the community - It's free](https://locklogin.eu/community)_
 * [Commands](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Commands)
 * [Module player](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Module-Player)
   * [Account manager](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Account-manager)
+* [API Cards](https://github.com/KarmaConfigs/LockLoginReborn/wiki/API-Card)
 ## Web API
 * [Request version](https://karmarepo.000webhostapp.com/locklogin/version)
 * [Legacy](https://karmarepo.000webhostapp.com/locklogin/version?channel=legacy)
