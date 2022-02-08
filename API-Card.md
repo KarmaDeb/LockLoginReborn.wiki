@@ -67,30 +67,35 @@ public class Main extends JavaPlugin {
     
     @Override
     public void onEnable() {
-        PluginModule contact = null;
-        for (PluginModule module : ModuleLoader.getModules()) {
-             if (module.name().equals("MyModuleName"))
-                 contact = module;
-        }
+        APICard.addCardListener(new CardAdapter() {
+            /**
+             * When a card has been completely queued
+             *
+             * @param event the card queue event wrapper
+             */
+            @Override
+            public void cardPostQueued(CardPostQueueEvent event) {
+                //The APICard owner module
+                PluginModule module = event.getModule();
+                //Where the APICard is stored, it's usually the same as 'getModule'
+                PluginModule container = event.getContainer();
 
-        if (contact != null) {
-            new Thread(() -> {
-                while (contact.consumeCard("teleport")) {
-                    APICard<ModulePlayer> card = contact.getCard("teleport");
-                    if (card != null) {
-                        ModulePlayer player = card.get();
-                        UUID id = player.getUUID();
-
-                        Player player = getServer().getPlayer(id);
-                        if (player != null && player.isOnline()) {
-                            getServer().getScheduler().runTask(this, () -> {
-                                player.teleport(/* idk */);
-                            })
-                        }
-                    }
+                //The APICard name identifier
+                String identifier = event.getIdentifier();
+                
+                if (container.consumeCard(module, identifier)) {
+                    //Make the module consume the card and remove it from the queue, so it can
+                    //be loaded using the getCard method
+                    
+                    APICard<ModulePlayer> card = container.getCard(module, identifier);
+                    
+                    UUID id = card.get().getUUID();
+                    Player player = getServer().getPlayer(id);
+                    
+                    player.teleport(/* somewhere */);
                 }
-            })
-        }
+            }
+        });
     }
 }
 ```
