@@ -100,7 +100,57 @@ public class Main extends JavaPlugin {
 }
 ```
 
-Of course you can implement it in a way it gets looped unlimitedly. This is just an example...
+Please note in the previous example the plugin only listens when a card is queued completely. But the correct way to read cards is using PluginModule#consumeCard(String) method and then using the PluginModule#getCard(String) method. Consuming a card means that the card will be removed from the queue cards and put to a temporal field to be accessed usin getCard method. Not doing that could cause errors and high memory usage.
+
+
+A correct way of listening plugin ABC cards would be this
+```java
+while (true) {
+    if (module.consumeCard("teleport")) {
+        APICard<ModulePlayer> card = module.getCard("teleport");
+
+        //Do whatever you want
+    }
+}
+```
+
+Or this:
+```java
+String[] identifiers = new String[]{"teleport", "another_example"}
+
+//Inside an async task
+while (true) {
+    for (String str : identifiers) {
+        module.consumeCard(str);
+    }
+}
+//Outside the async task
+
+APICard.addCardListener(new CardAdapter() {
+  /**
+   * When a card has been completely queued
+   *
+   * @param event the card queue event wrapper
+   */
+  @Override
+  public void cardPostQueued(CardConsumedEvent event) {
+    //The APICard owner module
+    PluginModule module = event.getModule();
+    //Where the APICard is stored, it's usually the same as 'getModule'
+    PluginModule container = event.getContainer();
+
+    //The APICard name identifier
+    String identifier = event.getIdentifier();
+
+    APICard < ModulePlayer > card = container.getCard(module, identifier);
+
+    UUID id = card.get().getUUID();
+    Player player = getServer().getPlayer(id);
+
+    player.teleport( /* somewhere */ );
+  }
+});
+```
 
 By default LockLogin provides you with theese APICards;
 
