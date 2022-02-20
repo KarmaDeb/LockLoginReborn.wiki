@@ -150,6 +150,22 @@ APICard.addCardListener(new CardAdapter() {
     player.teleport( /* somewhere */ );
   }
 });
+
+or you could even use the provided card event handler like this:
+
+```java
+/**
+ * When a card has been completely queued
+ *
+ * @param event the card queue event wrapper
+ */
+@Override
+public void cardPostQueued(CardPostQueueEvent event) {
+    PluginModule container = event.getContainer();
+    container.consumeCard(identifier);
+}
+```
+
 ```
 
 By default LockLogin provides you with theese APICards;
