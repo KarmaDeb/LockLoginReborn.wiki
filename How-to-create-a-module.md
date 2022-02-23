@@ -63,4 +63,4 @@ loader_velocity: path.to.my.main.class.for.velocity.extending.PluginModule
 https://mydomain.com/modulename/Latest.jar
 ```
 
-LockLogin API has more features, but it will be better for you to check [javadocs](https://locklogin.eu/javadocs)
+LockLogin API has more features, but it will be better for you to check [javadocs](https://karmaconfigs.ml/docs)
