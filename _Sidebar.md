@@ -1,4 +1,4 @@
-_[Join the community - It's free](https://locklogin.eu/community)_
+_[Join the community - It's free](https://karmaconfigs.ml/community)_
 ## For beginners
 ### [LockLogin](https://github.com/KarmaConfigs/LockLoginReborn/wiki)
 * [How to install](https://github.com/KarmaConfigs/LockLoginReborn/wiki/How-to-install-LockLogin)
@@ -14,9 +14,9 @@ _[Join the community - It's free](https://locklogin.eu/community)_
   * [Account manager](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Account-manager)
 * [API Cards](https://github.com/KarmaConfigs/LockLoginReborn/wiki/API-Card)
 ## Web API
-* [Request version](https://karmarepo.000webhostapp.com/locklogin/version)
-* [Legacy](https://karmarepo.000webhostapp.com/locklogin/version?channel=legacy)
-* [Snapshot](https://karmarepo.000webhostapp.com/locklogin/version?channel=snapshot)
-* [Release candidate](https://karmarepo.000webhostapp.com/locklogin/version?channel=rc)
-* [Release](https://karmarepo.000webhostapp.com/locklogin/version?channel=release)
-* [Fetch changelog](https://karmarepo.000webhostapp.com/locklogin/version?display=changelog)
+* [Request version](https://karmaconfigs.ml/locklogin/version)
+* [Legacy](https://karmaconfigs.ml/locklogin/version?channel=legacy)
+* [Snapshot](https://karmaconfigs.ml/locklogin/version?channel=snapshot)
+* [Release candidate](https://karmaconfigs.ml/locklogin/version?channel=rc)
+* [Release](https://karmaconfigs.ml/locklogin/version?channel=release)
+* [Fetch changelog](https://karmaconfigs.ml/locklogin/version?display=changelog)
