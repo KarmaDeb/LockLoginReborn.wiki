@@ -20,3 +20,4 @@ _[Join the community - It's free](https://karmaconfigs.ml/community)_
 * [Release candidate](https://karmaconfigs.ml/locklogin/version?channel=rc)
 * [Release](https://karmaconfigs.ml/locklogin/version?channel=release)
 * [Fetch changelog](https://karmaconfigs.ml/locklogin/version?display=changelog)
+* [Fetch modules](https://karmaconfigs.ml/locklogin/api/?modules=all)
