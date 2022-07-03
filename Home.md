@@ -18,7 +18,7 @@ about LockLogin.
 - Questions
 - Ideas
 
-Everything is wellcomed by and for LockLogin in [GSA discord](https://discord.gg/jRFfsdxnJR) or [LockLogin community](https://locklogin.eu/community)
+Everything is wellcomed by and for LockLogin in [RedDo discord](https://discord.gg/jRFfsdxnJR) or [LockLogin community](https://locklogin.eu/community)
 
 ## Opening a ticket
 
@@ -28,6 +28,6 @@ The most easy and fast is joining the [locklogin community](https://locklogin.eu
 Feel free to tag me (@KarmaDev)
 
 ### Discord
-Other option for if you need support for an issue, is opening a ticket, it's really easy, first of all join [GSA discord](https://discord.gg/jRFfsdxnJR) and follow instructions bellow
+Other option for if you need support for an issue, is opening a ticket, it's really easy, first of all join [RedDo discord](https://discord.gg/jRFfsdxnJR) and follow instructions bellow
 ![step 1 - Go to tickets](https://locklogin.eu/assets/step_1.png)
 ![step 2 - Click on the 📩 icon](https://locklogin.eu/assets/step_2.png)
