@@ -18,16 +18,11 @@ about LockLogin.
 - Questions
 - Ideas
 
-Everything is wellcomed by and for LockLogin in [RedDo discord](https://discord.gg/jRFfsdxnJR) or [LockLogin community](https://locklogin.eu/community)
+Everything is wellcomed by and for LockLogin in [RedDo discord](https://discord.gg/jRFfsdxnJR)
 
 ## Opening a ticket
 
-### LockLogin web
-The most easy and fast is joining the [locklogin community](https://locklogin.eu/community/) and create a new disccusion with the Help main tag
-![step 1 - create discussion](https://locklogin.eu/assets/step_community_1.png)
-Feel free to tag me (@KarmaDev)
-
 ### Discord
 Other option for if you need support for an issue, is opening a ticket, it's really easy, first of all join [RedDo discord](https://discord.gg/jRFfsdxnJR) and follow instructions bellow
-Step 1 - Go to tickets
-Step 2 - Click on the 📩 icon
+- Step 1 - Go to tickets
+- Step 2 - Click on the 📩 icon
