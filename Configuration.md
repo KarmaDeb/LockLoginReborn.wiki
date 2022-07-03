@@ -294,48 +294,48 @@ Lang: en_EN
 ModulePrefix: "$"
 ```
 
-| Option 	| Description 	|
-|-	|-	|
-| ServerName 	| The 'ServerName' option is used by some messages and will be used by the plugin when an action is performed from console. For example, when deleting a client account, the client will see how removed his account, in case the console did, the user will see the 'ServerName' value, instead of SERVER or CONSOLE. 	|
-| BungeeMotd    | BungeeMotd manages if the plugin changes the MOTD and how. For example, if this option is enabled and the plugin is starting, MOTD will be replaced with a message like "The server is starting". Or if the server is in BungeeCord mode and someone pings directly the server, the MOTD will be replaced with "This server is being protected by LockLogin |
-| PanelKey      | The panel key is a non-integrated option that manages the panel connection key for the LockLogin web. In a future, LockLogin will be able to be managed from a web panel so server owners can manage the player accounts in a really easy way |
-| Register\|Login:Boss 	| This will toggle the boss bar for non authenticated players. When true a boss bar will be shown to the player, telling him how much time he has to authenticate, the boss bar health is relative to the time the player has. 	|
-| Register\|Login:Blind 	| When true, a blind effect will be applied to the player 	|
-| Register\|Login:Nausea 	| When true, a nausea effect will be applied to the player ( not so effective when blind is disabled ) 	|
-| Register\|Login:TimeOut 	| This will specify how much time the player has to login or register, when the time reachs 0, the player will be kicked 	|
-| Register:Max 	| The maximum number of accounts that can be per IP, I recommend to leave this in 0, and manage manually these type of things, as there's a chance a player someday receives an IP that has been used before by other player. See [commands and permissions](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Commands-and-permissions) to view the command to lookup a player alt accounts. 	|
-| Login:MaxTries 	| The maximum amount of tries a player has to try to login before getting kicked for incorrect password 	|
-| Sessions:Enabled 	| Enable the possibility for the user to enable persistent session on his account. See [commands and permissions](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Commands-and-permissions) to view the command that allows the player to do that. 	|
-| Sessions:Time 	| The sessions life time ( in minutes ) 	|
-| IpHealthCheck         | This option manages if the plugin should scan player IPs to ensure if they are proxied or not and if they are server safe as minecraft nor spigot does that by default |
-| UUIDValidator         | This option manages if the plugin should scan player UUIDs. This is a method to block UUID spoofers and avoid your server to be hacked |
-| HideNonLogged 	| Experimental feature ( not recommended to enable ). This will hide a non-authenticated player from all the authenticated players and the other non authenticated players, and will also hide all the players from the non-authenticated player. 	|
-| MessageInterval:Registration 	| The interval ( in seconds ) the register message will be sent ( must be minor to the Register:TimeOut value ) 	|
-| MessageInterval:Logging 	| The interval ( in seconds ) the login message will be sent ( must be minor to the Login:TimeOut value ) 	|
-| Captcha:Enabled 	| Enable or disable the captcha feature, I recommend this for servers who receive constantly bot attacks, LockLogin won't create the player account until the player has verified his captcha. 	|
-| Captcha:Difficulty:Length 	| The captcha code length 	|
-| Captcha:Difficulty:Letters 	| Include letters into the captcha, instead of generating an only-numbers captcha code 	|
-| Captcha:Strikethrough:Enabled 	| Apply a strikethrough effect to the captcha code, to make it difficult to read 	|
-| Captcha:Strikethrough:Random 	| Apply the strikethrough effect to random letters/numbers, instead of all the captcha code, believe it or not, while this option is true the captcha is more difficult 	|
-| Encryption:Passwords 	| This will tell the plugin which one of the supported algorithms to use when hashing a password, the plugin will update the player password hash automatically everytime this option is changed 	|
-| Encryption:Pins 	| This will tell the plugin which one of the supported algorithms to use when hashing a pin, or 2fa scratch codes 	|
-| Encryption:Encrypt    | This option manages if the plugin should encrypt passwords in base64 too. As base64 can be easily decrypted, this option is completely optional |
-| Encryption:VirtualID  | This option is an anti-bruteforce option for your server. It will hash the passwords with a server-unique virtual ID, so if someone steals your player accounts, he won't be able to bruteforce them |
-| BlockUnsafePasswords 	| While this in true, when a player tries to register or login using an insecure password acording to the plugin, he will be required to set the password again, or his registration will not be valid and he will have to register again. 	|
-| BruteForce:Tries 	| The maximum amount of fails a player can commit for invalid password login kick before being banned by LockLogin temporally. 	|
-| BruteForce:BlockTime 	| The ban time ( in minutes ) 	|
-| AllowSameIp 	| This will tell the plugin how to react when a player joins the server, but he's already in the server. The plugin will deny the connection, but if this option is true, and the player who's trying to join has the same IP that the one who is in the server, the player session will be invalidated and the connection will be allowed. 	|
-| Pin 	| Enable the pin system globally 	|
-| 2FA 	| Enable the 2FA system globally [click here for more info](https://www.youtube.com/watch?v=zcLxFQgCrnU) 	|
-| Updater:Channel 	| The update channel the plugin will use when searching for updates, the available channels are: SNAPSHOT -> RC \| RELEASE_CANDIDATE -> RELEASE 	|
-| Updater:Check 	| Toggle the constant update check of the plugin, when false, the version check will be only performed when the plugin starts. 	|
-| Updater:CheckTime 	| The version check interval ( in minutes ) 	|
-| Spawn:Manage 	| Allows the plugin to send the player to a defined location when he joins. See [commands and permissions](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Commands-and-permissions) to see how to set the spawn location. 	|
-| Spawn:TakeBack 	| Sends the player to his last location after logging in or register. 	|
-| Spawn:SpawnDistance   | The distance between spawn point and player in where the player last location won't be stored |
-| ClearChat 	| Clear the player chat when he joins the server. 	|
-| CheckNames 	| Check the player names, respecting mojang's name criterial. ( 3-16 characters, only _ as special character allowed ) 	|
-| EnforceNameCheck | Makes the name checker also check if there's a player with a similar name already registered |
-| NameCheckProtocol | The plugin uses internal protocols to perform the name check. This option forces the plugin to use one of them |
-| Lang 	| Sets the plugin language, the current available official language ( doesn't need to download community language ) are: English, Spanish, French, German  The country code can be also used as the language ( Lang: en_EN; Lang: es_ES... ). The community language file must start with messages_, for example messages_enchantingTable.yml, then in the configuration: Lang: 'enchantingTable' 	|
-| ModulePrefix 	| This will set the modules command prefix, by default it's $ ( for example: $helpme ) 	|
+| Option 	| Description 	| Default |
+|-	|-	| - |
+| ServerName 	| The 'ServerName' option is used by some messages and will be used by the plugin when an action is performed from console. For example, when deleting a client account, the client will see how removed his account, in case the console did, the user will see the 'ServerName' value, instead of SERVER or CONSOLE. 	| _undefined_ `text` |
+| BungeeMotd    | BungeeMotd manages if the plugin changes the MOTD and how. For example, if this option is enabled and the plugin is starting, MOTD will be replaced with a message like "The server is starting". Or if the server is in BungeeCord mode and someone pings directly the server, the MOTD will be replaced with "This server is being protected by LockLogin | Enabled `true/false` |
+| PanelKey      | The panel key is a non-integrated option that manages the panel connection key for the LockLogin web. In a future, LockLogin will be able to be managed from a web panel so server owners can manage the player accounts in a really easy way | _undefined_ `text` |
+| Register\|Login:Boss 	| This will toggle the boss bar for non authenticated players. When true a boss bar will be shown to the player, telling him how much time he has to authenticate, the boss bar health is relative to the time the player has. 	| Enabled `true/false` |
+| Register\|Login:Blind 	| When true, a blind effect will be applied to the player 	| Disabled `true/false` |
+| Register\|Login:Nausea 	| When true, a nausea effect will be applied to the player ( not so effective when blind is disabled ) 	| Disabled `true/false` |
+| Register\|Login:TimeOut 	| This will specify how much time the player has to login or register, when the time reachs 0, the player will be kicked 	| 60 `seconds` |
+| Register:Max 	| The maximum number of accounts that can be per IP, I recommend to leave this in 0, and manage manually these type of things, as there's a chance a player someday receives an IP that has been used before by other player. See [commands and permissions](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Commands-and-permissions) to view the command to lookup a player alt accounts. 	| 2 `accounts` |
+| Login:MaxTries 	| The maximum amount of tries a player has to try to login before getting kicked for incorrect password 	| 5 `seconds` |
+| Sessions:Enabled 	| Enable the possibility for the user to enable persistent session on his account. See [commands and permissions](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Commands-and-permissions) to view the command that allows the player to do that. 	| Disabled |
+| Sessions:Time 	| The sessions life time ( in minutes ) 	| 5 `minutes` |
+| IpHealthCheck         | This option manages if the plugin should scan player IPs to ensure if they are proxied or not and if they are server safe as minecraft nor spigot does that by default | Enabled `true/false` |
+| UUIDValidator         | This option manages if the plugin should scan player UUIDs. This is a method to block UUID spoofers and avoid your server to be hacked | Enabled `true/false` |
+| HideNonLogged 	| Experimental feature ( not recommended to enable ). This will hide a non-authenticated player from all the authenticated players and the other non authenticated players, and will also hide all the players from the non-authenticated player. 	| Disabled `true/false` |
+| MessageInterval:Registration 	| The interval ( in seconds ) the register message will be sent ( must be minor to the Register:TimeOut value ) 	| 5 `seconds` |
+| MessageInterval:Logging 	| The interval ( in seconds ) the login message will be sent ( must be minor to the Login:TimeOut value ) 	| 5 `seconds` |
+| Captcha:Enabled 	| Enable or disable the captcha feature, I recommend this for servers who receive constantly bot attacks, LockLogin won't create the player account until the player has verified his captcha. 	| Enabled `true/false` |
+| Captcha:Difficulty:Length 	| The captcha code length 	| 8 `characters` |
+| Captcha:Difficulty:Letters 	| Include letters into the captcha, instead of generating an only-numbers captcha code 	| Enabled `true/false` |
+| Captcha:Strikethrough:Enabled 	| Apply a strikethrough effect to the captcha code, to make it difficult to read 	| Enabled `true/false` |
+| Captcha:Strikethrough:Random 	| Apply the strikethrough effect to random letters/numbers, instead of all the captcha code, believe it or not, while this option is true the captcha is more difficult 	| Enabled `true/false` |
+| Encryption:Passwords 	| This will tell the plugin which one of the supported algorithms to use when hashing a password, the plugin will update the player password hash automatically everytime this option is changed 	| SHA512 `text` |
+| Encryption:Pins 	| This will tell the plugin which one of the supported algorithms to use when hashing a pin, or 2fa scratch codes 	| SHA512 `text` |
+| Encryption:Encrypt    | This option manages if the plugin should encrypt passwords in base64 too. As base64 can be easily decrypted, this option is completely optional | Enabled `true/false` |
+| Encryption:VirtualID  | This option is an anti-bruteforce option for your server. It will hash the passwords with a server-unique virtual ID, so if someone steals your player accounts, he won't be able to bruteforce them | Disabled `true/false` |
+| BlockUnsafePasswords 	| While this in true, when a player tries to register or login using an insecure password acording to the plugin, he will be required to set the password again, or his registration will not be valid and he will have to register again. 	| Enabled `true/false` |
+| BruteForce:Tries 	| The maximum amount of fails a player can commit for invalid password login kick before being banned by LockLogin temporally. 	| 3 `attempts` |
+| BruteForce:BlockTime 	| The ban time ( in minutes ) 	| 30 `minutes` |
+| AllowSameIp 	| This will tell the plugin how to react when a player joins the server, but he's already in the server. The plugin will deny the connection, but if this option is true, and the player who's trying to join has the same IP that the one who is in the server, the player session will be invalidated and the connection will be allowed. 	| Enabled `true/false` |
+| Pin 	| Enable the pin system globally 	| Enabled `true/false` |
+| 2FA 	| Enable the 2FA system globally [click here for more info](https://www.youtube.com/watch?v=zcLxFQgCrnU) 	| Enabled `true/false` |
+| Updater:Channel 	| The update channel the plugin will use when searching for updates, the available channels are: SNAPSHOT -> RC \| RELEASE_CANDIDATE -> RELEASE 	| RELEASE `text`
+| Updater:Check 	| Toggle the constant update check of the plugin, when false, the version check will be only performed when the plugin starts. 	| Enabled `true/false` |
+| Updater:CheckTime 	| The version check interval ( in minutes ) 	| 10 `minutes` |
+| Spawn:Manage 	| Allows the plugin to send the player to a defined location when he joins. See [commands and permissions](https://github.com/KarmaConfigs/LockLoginReborn/wiki/Commands-and-permissions) to see how to set the spawn location. 	| Disabled `true/false` |
+| Spawn:TakeBack 	| Sends the player to his last location after logging in or register. 	| Disabled `true/false` |
+| Spawn:SpawnDistance   | The distance between spawn point and player in where the player last location won't be stored | 30 `blocks` |
+| ClearChat 	| Clear the player chat when he joins the server. 	| Disabled `true/false` |
+| CheckNames 	| Check the player names, respecting mojang's name criterial. ( 3-16 characters, only _ as special character allowed ) 	| Enabled `true/false` |
+| EnforceNameCheck | Makes the name checker also check if there's a player with a similar name already registered | Disabled `true/false` |
+| NameCheckProtocol | The plugin uses internal protocols to perform the name check. This option forces the plugin to use one of them | 2 `number` |
+| Lang 	| Sets the plugin language, the current available official language ( doesn't need to download community language ) are: English, Spanish, French, German  The country code can be also used as the language ( Lang: en_EN; Lang: es_ES... ). The community language file must start with messages_, for example messages_enchantingTable.yml, then in the configuration: Lang: 'enchantingTable' 	| en_EN `text`
+| ModulePrefix 	| This will set the modules command prefix, by default it's $ ( for example: $helpme ) 	| $ `text`
