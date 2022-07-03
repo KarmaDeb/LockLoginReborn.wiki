@@ -29,5 +29,5 @@ Feel free to tag me (@KarmaDev)
 
 ### Discord
 Other option for if you need support for an issue, is opening a ticket, it's really easy, first of all join [RedDo discord](https://discord.gg/jRFfsdxnJR) and follow instructions bellow
-![step 1 - Go to tickets](https://locklogin.eu/assets/step_1.png)
-![step 2 - Click on the 📩 icon](https://locklogin.eu/assets/step_2.png)
+Step 1 - Go to tickets
+Step 2 - Click on the 📩 icon
