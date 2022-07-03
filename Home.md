@@ -24,5 +24,5 @@ Everything is wellcomed by and for LockLogin in [RedDo discord](https://discord.
 
 ### Discord
 Other option for if you need support for an issue, is opening a ticket, it's really easy, first of all join [RedDo discord](https://discord.gg/jRFfsdxnJR) and follow instructions bellow
-- Step 1 - Go to tickets
-- Step 2 - Click on the 📩 icon
+1. Go to tickets
+2. Click on the 📩 icon
