@@ -4,34 +4,19 @@ Installing LockLogin is really easy, specially for bungee/velocity in comparatio
 
 ## In single environment ( bukkit, spigot, paper... )
 
-1. Download [latest LockLogin release](https://locklogin.eu/download/?channel=release), but you can also choose between
-    - [Legacy release](https://locklogin.eu/download/?channel=legacy)
-    - [Release candidate](https://locklogin.eu/download/?channel=rc)
-    - [Snapshot release](https://locklogin.eu/download/?channel=snapshot)<br>
-    **READ THIS**: I only recommend using latest release or release candidate, as snapshot builds are specially for beta testers, and legacy releases are not longer supported
-
+1. Download the [latest version](https://www.spigotmc.org/resources/rd-locklogin.75156/) of the plugin
 2. Put the downloaded jar in your plugins folder
 3. Start your server
 
 ## In multiple enviroment ( bungee, velocity... )
 
-1. Download [latest LockLogin release](https://locklogin.eu/download/?channel=release), but you can also choose between
-    - [Legacy release](https://locklogin.eu/download/?channel=legacy)
-    - [Release candidate](https://locklogin.eu/download/?channel=rc)
-    - [Snapshot release](https://locklogin.eu/download/?channel=snapshot)<br>
-    **READ THIS**: I only recommend using latest release or release candidate, as snapshot builds are specially for beta testers, and legacy releases are not longer supported
-
+1. Download the [latest version](https://www.spigotmc.org/resources/rd-locklogin.75156/) of the plugin
 2. Put the downloaded jar in your **PROXY** plugins folder, **AND IN ALL YOUR SINGLE ENVIROMENT SERVERS PLUGINS FOLDER**
 3. Start your proxy and servers
 
 ## In multiple enviroment, with multiple proxies
 
-1. Download [latest LockLogin release](https://locklogin.eu/download/?channel=release), but you can also choose between
-    - [Legacy release](https://locklogin.eu/download/?channel=legacy)
-    - [Release candidate](https://locklogin.eu/download/?channel=rc)
-    - [Snapshot release](https://locklogin.eu/download/?channel=snapshot)<br>
-    **READ THIS**: I only recommend using latest release or release candidate, as snapshot builds are specially for beta testers, and legacy releases are not longer supported
-
+1. Download the [latest version](https://www.spigotmc.org/resources/rd-locklogin.75156/) of the plugin
 2. Put the downloaded jar in all your **PROXY** plugins folder, **AND IN ALL YOUR SINGLE ENVIROMENT SERVERS PLUGINS FOLDER**
 3. Start all your proxies
 4. Stop all your proxies
@@ -62,18 +47,26 @@ Options:
 #the proxy instances! You can write here
 #whatever you want. BUT MUST BE THE SAME
 #AS YOUR OTHER PROXY.YML CONFIGURATION FILES
-ProxyKey: '3Yue6R62HtujYQFn9q2KjcKo5vPz2Fbe'
-
-#This is the time the plugin will check
-#for the server if is alive, this is useful
-#to invalidate temporal keys and avoid ghost servers
-ServerLifeCheck: 5
+ProxyKey: ""
 
 #PLEASE DO NOT MODIFY THIS, THIS IS
 #YOUR UNIQUE BUNGEECORD PROXY ID
 #AND THIS WILL BE USED FOR MULTI-BUNGEE
 #IF ENABLED
-ID: '1ebfbb04-12b7-4362-afd3-306f8638c35b'
+ID: ""
+
+#Karma remote messaging protocol info.
+#The address is the IP address in where this
+#server remote messaging will be hosted, and the port
+#is the port that will listen for new connections.
+#
+#By default, there are no extra steps while all servers are running locally
+#but if your bungee server is out of your network, for example, in another VPS
+#which is not the same as your spigot servers, then you should CHANGE and
+#OPEN the port for TCP, and also change the Address to the local IPv4 address
+Channel:
+  Address: "127.0.0.1"
+  Port: 49305
 
 #Manage which servers will use LockLogin
 # This works like server-priority of bungee's configuration,
@@ -83,9 +76,11 @@ ID: '1ebfbb04-12b7-4362-afd3-306f8638c35b'
 # To use all the servers you can use '*' or add all of them manually
 Servers:
   Lobby:
-  - 'lobby'
+    - "lobby"
+    - "lobbyFallBack"
   Auth:
-  - 'auth'
+    - "auth"
+    - "authFallBack"
 ```
 6. Edit ProxyKey and make it match with all your proxies proxy.yml configuration
 7. Start your proxies and servers
