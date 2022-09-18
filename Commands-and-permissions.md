@@ -16,6 +16,7 @@ There's a list of commands with their description, permission and default option
 | /setloginspawn            | Sets the plugin spawn                             | locklogin.location<br>locklogin.location.spawn                          | NO      |
 | /lastloc                  | Manage last locations                             | locklogin.location<br>locklogin.location.client                         | NO      |
 | /playerinfo               | Get player info                                   | locklogin.info<br>locklogin.info.request                                | NO      |
+| /account change           | Change the current password                       | | YES |
 | /account alts             | Get possible player alts                          | locklogin.info<br>locklogin.info.alt                                    | NO      |
 | /account close            | Logs out a player                                 | locklogin.account<br>locklogin.account.close                            | NO      |
 | /account remove           | Removes a player account                          | locklogin.account<br>locklogin.account.remove                           | NO      |
